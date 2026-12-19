@@ -1,0 +1,2 @@
+# 原生桌面 GUI 使用 Python 标准库 tkinter / ttk，无额外 GUI 依赖。
+# 使用带 Tcl/Tk 支持的 Python；模型计算依赖仍由 check_env.py 检查。
